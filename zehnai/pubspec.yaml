@@ -1,0 +1,44 @@
+name: zehnai
+description: ZehnAI - Free AI study companion for Pakistani students, powered by Groq.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  flutter_markdown: ^0.7.3
+  provider: ^6.1.2
+  google_fonts: ^6.2.1
+  shared_preferences: ^2.3.2
+  http: ^1.2.2
+  file_picker: ^8.1.2
+  url_launcher: ^6.3.1
+  syncfusion_flutter_pdf: ">=27.0.0 <40.0.0"
+  docx_to_text: ^1.0.1
+  flutter_image_compress: ^2.3.0
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/app_logo.png
+
+# Run `flutter pub run flutter_launcher_icons` after `flutter pub get`
+# to generate the Android/iOS launcher icons from this logo.
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_logo.png"
+  min_sdk_android: 21
+  remove_alpha_ios: true
+  background_color_ios: "#FFFFFF"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/app_logo.png"
